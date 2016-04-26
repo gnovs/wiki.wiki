@@ -1,11 +1,30 @@
+Before beginning to filter the SeaFlow data, there is some important terminology to understand.
+
+OPP: optimally positioned particles; these are particles with fsc_small values greater than zero and small D1/D2 values, which indicates that the laser hit the particle near the center (mostly aligned).
+
+fsc_small: forward scatter small. This value should be greater than zero if a particle is an OPP because the forward scatter is an indicator that the laser redirected light forwards. This means the particle may be aligned correctly.
+
+D1 & D2: These values represent the particle's light side scatter. If a particle has large D1 and/or D2 values, this is an indicator that the particle is not correctly aligned, because much of the light is scattering to the right and left instead of almost exclusively forward. OPP should have relatively small D1 and D2 values. 
+
+pe: This value indicates the amount of orange light scattered. Beads have large pe values, whereas photosynthetic particles like prochlorococcus have small values. This can be used to align the particles so that the beads are clustered with large pe values; if this is a trend in the graphs, the data may be well aligned/filtered.
+
+chl_small: This value indicates the chlorophyll content of the particle, the amount of green light scattered. A chl_small value not equal to zero indicate the organism is likely photosynthetic (prochlorococcus) or a bead.
+
+
+
 When filtering SeaFlow data, there are 5 variables to consider:
 
-width: this represents the width of the red lines pictured below, which determines the size of the data set that will be manipulated in the following calculations. for SeaFlow filtering, a width of 0.2 is a generally good number for encompassing data.
+
+origin: This will determine the value of D2-D1 where the width lines will originate from. Under ideal conditions, D2-D1 would be 0, indicating an equally aligned particles (equal light scatter on each side). This number
+
+width: This represents the space between the red lines pictured below, which determines the size of the data set that will be manipulated in the following calculations. For SeaFlow filtering, a width of 0.2 is a generally good number for encompassing data.
 
 ![](https://www.flickr.com/photos/142269254@N08/26378435040/in/dateposted-public/)
 
+notch1: This number represents the slope of the line in the graph below. A slope of 1 cuts diagonally from corner to corner, larger values are more horizontal, and smaller values are more vertical. The first notch value should encompass the OPP below the slope line, which tends to be the area with the most particles displaying some forward scatter (greater than zero) and smaller D1 values, meaning the particles are likely to be aligned. 
 
-notch1:
-notch2:
-origin:
-offset:
+notch2: This number also represents the slope of the line in the next graph. The data at this point has already been filtered based on D1 values, so this graph filters based on D2 values. The process follows the same logic as mentioned above, just based on light scatter in the opposite direction (both are indicators of misalignment).
+
+offset: This value determines the y-intercept of the notch slope lines in the past two graphs. This can be used to accurately gate the OPP. Negative values will gate excluding very small forward scatter values, whereas positive values will gate including larger D1/D2 values.
+
+
