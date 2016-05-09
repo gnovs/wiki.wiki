@@ -27,4 +27,9 @@
 ## Width
 As mentioned before, width will normally be around 0.2, which is a good default value for including about the right amount of particles. Width will need to be readjusted if you notice that the lines gating the particles are cutting through a large group of potentially crucial particles, and the two lines can't just be shifted to encompass the density of the particles. In this case, the lines need to be widened. Here is an example of that case. 
 
-In this picture, you can see that the bottom line encompasses the majority of the particle density, but the top line cuts through this same mass of particles. From here, you should first shift the two lines up in order to center the particle density between the two lines (see the origin section for details). After shifting, the entire particle density is most likely still not included in this width; this is when you would widen the width. Start with larger increments of about .5, and decrement by 0.25, 0.1, 0.05 until you see fit. 
+In this picture, you can see that the bottom line encompasses the majority of the particle density, but the top line cuts through this same mass of particles. From here, you should first shift the two lines up in order to center the particle density between the two lines (see the origin section for details). After shifting, the entire particle density is most likely still not included in this width; this is when you would widen the width. Start with larger increments of about .5, and increment or decrement by 0.25, 0.1, 0.05 until you see fit. 
+
+Oppositely, if the width encompassed the main density of the particles and then some, it is a good idea to narrow the width by similar increments above in order to encompass all of the densest spot, and not include particles that stray very far from that.
+
+## Origin 
+
