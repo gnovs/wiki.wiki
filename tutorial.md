@@ -52,5 +52,10 @@ It is important to focus on the cluster of particles with small D1/D2 values and
 
 ## Offset
 
+The offset is the y-intercept of the Notch slope in the Notch 1/ Notch 2 graphs. 
+
 If the cluster of particle density is very close to the origin, increase the offset value to include the entire cluster.
+
 Vice versa, if the cluster of particle density is situated at a larger fsc_small value, the offset can be made slightly negative to filter out the particles with fsc_small values of 0.
+
+The offset value is one that affects both graphs; in most cases, it can be kept reasonably close to 0. Unless the cluster is drastically far from the origin, avoid decreasing the offset to avoid filtering out good data.
