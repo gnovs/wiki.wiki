@@ -43,4 +43,11 @@ After allowing the automatic mean to be calculated, the majority of this data is
 
 ## Notch 1 / Notch 2
 
+Notch 1 & Notch 2 should be adjusted so that the slope line in the two Focus graphs encompasses the relevant particle density without including inaccurately aligned particles. The numerical adjustments are detailed above.
+
+The slope should be made **larger**(less steep, more horizontal) if the density is clustered further **right** from the origin.
+The slope should be made **smaller**(more steep, more vertical) if the density is clustered **close** to the origin. 
+
+It is important to focus on the cluster of particles with small D1/D2 values and relatively small fsc_small values in this step and to make sure the slope does not cut off any of their distribution. An fsc_small value of 0 implies the particle is negligible, but it is difficult to filter these out without cutting into the important particles.
+
 ## Offset
