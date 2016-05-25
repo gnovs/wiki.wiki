@@ -51,3 +51,6 @@ The slope should be made **smaller**(more steep, more vertical) if the density i
 It is important to focus on the cluster of particles with small D1/D2 values and relatively small fsc_small values in this step and to make sure the slope does not cut off any of their distribution. An fsc_small value of 0 implies the particle is negligible, but it is difficult to filter these out without cutting into the important particles.
 
 ## Offset
+
+If the cluster of particle density is very close to the origin, increase the offset value to include the entire cluster.
+Vice versa, if the cluster of particle density is situated at a larger fsc_small value, the offset can be made slightly negative to filter out the particles with fsc_small values of 0.
