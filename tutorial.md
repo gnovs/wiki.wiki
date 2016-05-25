@@ -37,7 +37,9 @@ The automatic settings for width will calculate the mean D1-D2 value based on th
 
 In this first graph, I manually set the origin value to 0. This leaves most of the particle density with low D1/D2 values excluded from the following analysis; these data points are likely to be the important Prochlorococcus data, so it is important to adjust the origin value in this case.
 
+
 After allowing the automatic mean to be calculated, the majority of this data is captured in the width. You may notice that the larger cluster with bigger D1/D2 values does not seem to be centered; this is okay, because the D1/D2 values are so large that the particles are going to be filtered out in the following steps using notch & offset.
+
 
 ## Notch 1 / Notch 2
 
